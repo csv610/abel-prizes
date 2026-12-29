@@ -316,7 +316,7 @@ A "sheaf" is essentially a tool for tracking \emph{local information} and decidi
 \end{itemize}
 \end{knowledgebridge}
 
-In the 1950s, Serre turned his attention to algebraic geometry. Using the theory of sheaves, which Leray had also invented, Serre developed the cohomology theory of coherent sheaves on algebraic varieties. His paper "Faisceaux algébriques cohérents" (1955) introduced what is now called \emph{Serre's GAGA theorem} (Géométrie Algébrique et Géométrie Analytique), which established a deep equivalence between algebraic geometry over $\mathbb{C}$ and complex analytic geometry.
+In the 1950s, Serre turned his attention to algebraic geometry. Using the theory of sheaves, which Leray had also developed, Serre advanced the cohomology theory of coherent sheaves on algebraic varieties. His 1955--1956 paper \emph{Géométrie algébrique et géométrie analytique} established a comparison for complex projective varieties: analytification gives an equivalence between coherent algebraic and coherent analytic sheaves and preserves their cohomology.\footnote{J.-P. Serre, ``Géométrie algébrique et géométrie analytique,'' \emph{Annales de l'Institut Fourier} 6 (1956), 1--42.}
 
 
 The GAGA theorem states that for a projective algebraic variety $X$ over $\mathbb{C}$, there is an equivalence of categories between coherent algebraic sheaves on $X$ and coherent analytic sheaves on the associated complex analytic space $X^{\mathrm{an}}$. Moreover, the cohomology groups computed in the algebraic and analytic categories are isomorphic.
@@ -340,7 +340,7 @@ Serre's contributions included:
 
 Serre made fundamental contributions to the theory of Lie algebras and algebraic groups. His book "Lie Algebras and Lie Groups\index{Lie groups}" (1965) and his lectures at Harvard on "Algebraic Groups and Class Fields" (1966) helped shape the modern understanding of these subjects.
 
-In particular, Serre's work on Galois cohomology of algebraic groups led to important results on the classification of algebraic groups over arbitrary fields, including the proof that every semisimple algebraic group over a perfect field is quasi-split (the existence of a Borel subgroup defined over the field).
+Serre's work helped establish Galois cohomology as a tool for studying and classifying algebraic groups over fields. Quasi-splitness, meaning that the group has a Borel subgroup defined over the ground field, requires additional hypotheses; it does not hold for every semisimple group over a perfect field. For example, the norm-one group of the Hamilton quaternions over $\mathbb{R}$ is anisotropic and not quasi-split.\footnote{J. S. Milne, \emph{Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field}, 2022, Chapter 25.}
 
 \subsection{Number Theory}
 
@@ -541,7 +541,7 @@ The computational implementation of Serre's ideas is an active field:
 
 \item \textbf{Algebraic Geometry Software}: The computation of sheaf cohomology on algebraic varieties, using Serre's methods, is implemented in software packages like Macaulay2 and Singular.
 
-\item \textbf{Cryptography}: The security analysis of elliptic curve cryptosystems relies on the computation of Galois cohomology groups. Algorithms for computing Selmer groups and Shafarevich--Tate groups, which build on Serre's work, are essential for cryptographic practice.
+\item \textbf{Cryptography}: Ordinary elliptic-curve cryptography is based on the elliptic-curve discrete logarithm problem, together with appropriate parameter choices and implementation. Computing Selmer or Shafarevich--Tate groups is important in arithmetic geometry, but is not a routine or essential part of ECC security analysis.\footnote{ISO/IEC 15946-5:2022, \emph{Information security -- Cryptographic techniques based on elliptic curves -- Part 5: Elliptic curve generation}.}
 \end{itemize}
 
 \subsection{Education and Legacy}

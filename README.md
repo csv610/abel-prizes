@@ -10,16 +10,17 @@
 
 **The Abel Prize Laureates** is a comprehensive guide to every Abel Prize awarded from its inauguration in 2003 through 2024 — covering 22 prize years and 27 individual laureates. Written by **Chaman Singh Verma**, the book shatters the perception that modern mathematics is a collection of isolated, impenetrable subfields, instead revealing the deep structural unity across topology, geometry, algebra, number theory, and analysis.
 
-Each chapter is a self-contained portrait of a laureate and their breakthrough, structured in six pedagogical layers:
+Each chapter follows a problem-driven path. The order and emphasis vary by topic, with biography and applications included where they help explain the mathematics:
 
-| Layer | Purpose |
+| Stage | Purpose |
 |---|---|
-| **Biographical Sketch** | Education, advisors, and career milestones |
-| **High-Level View** | Jargon-free explanations with a signature metaphor |
-| **Behind the Breakthrough** | Narrative history, anecdotes, and mentors |
-| **Applied Science & Algorithms** | Real-world applications and computational implementations |
-| **The Research Frontier** | Open problems and active research directions |
-| **Guided Exercises** | Graded challenges for students |
+| **The Mathematical Problem** | State the central question and explain why it was difficult |
+| **Intuition and Examples** | Build understanding from concrete cases |
+| **The Toolkit** | Introduce the definitions and tools needed for the mathematics |
+| **The Strategy** | Explain the documented route to the result and the role of its tools |
+| **The Main Result** | State the theorem, proof or proof strategy, and consequences |
+| **Exercises and Further Directions** | Practise the ideas and explore extensions and open questions |
+| **Biography, Applications, and Legacy** | Add historical and applied context where it supports learning |
 
 ---
 
@@ -78,3 +79,16 @@ Each chapter is a self-contained portrait of a laureate and their breakthrough, 
 ---
 
 *Compiled with LaTeX. All chapters written as `.tex` sources for reproducible PDF generation.*
+
+## Build the PDF
+
+Install a LaTeX distribution with the packages used in `abel_prize_book.tex`, plus `makeindex`. From the repository root, run:
+
+```sh
+pdflatex -interaction=nonstopmode -halt-on-error abel_prize_book.tex
+makeindex abel_prize_book.idx
+pdflatex -interaction=nonstopmode -halt-on-error abel_prize_book.tex
+pdflatex -interaction=nonstopmode -halt-on-error abel_prize_book.tex
+```
+
+The output is `abel_prize_book.pdf`. The PDF is a generated build artifact and is ignored by Git.
